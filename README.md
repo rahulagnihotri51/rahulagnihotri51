@@ -9,7 +9,7 @@
 </div>
 
 <h3 align="center">
-  A Full-Stack Developer, Creative Coder & Problem Solver from Kanpur, Uttar Pradesh, India 📍
+  A Full-Stack Developer, Open Source Contributor & Problem Solver from Kanpur, Uttar Pradesh, India 📍
 </h3>
 
 <p align="center">
